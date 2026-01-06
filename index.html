@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.rtl.min.css" integrity="sha384-CfCrinSRH2IR6a4e6fy2q6ioOX7O6Mtm1L9vRvFZ1trBncWmMePhzvafv7oIcWiW" crossorigin="anonymous" />
+
+    <!-- My Css -->
+    <link rel="stylesheet" href="gallery/css/style.css" />
+    <title>Project 2</title>
+  </head>
+  <body>
+    
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light fs-5" style="background-color: palevioletred;">
+      
+      <div class="container">
+        <img src="gallery/img/logo.jpeg" alt="Logo" height="50" class="rounded-circle img-thumbnai" />
+        <a class="navbar-brand fs-2 " href="#">Bola Susu Yummy</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link ms-2" aria-current="page" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#tentang-kami">Tentang Kami</a>
+            </li>
+            <li class="nav-item dropdown ">
+              <a class="nav-link dropdown-toggle " href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Dropdown </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li><a class="dropdown-item" href="#paket-harga"></p>paket Bola Susu</a></li>
+                <li><a class="dropdown-item" href="#review">review</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="#contact">Contact</a></li>
+              </ul>
+            </li>
+          </ul>
+          <form class="d-flex">
+            <input class="px-1 search fs-5 rounded-pill " type="search" placeholder="Search" aria-label="Search" />
+            <button class="btn1 fs-6 rounded-pill " type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <!--  Akhir Navbar -->
+
+    <!-- Home -->
+    <section class="main min-vh-100 d-flex align-items-center">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-7">
+                <h1 class="fw-bold display-2">Bola Susu Lumer & Manis</h1>
+                <p class="fs-2">Lembut, manis, bikin nagih 🥛</p>
+               <a href="https://www.instagram.com/bolsu_yummy" class="btn btn-outline-secondary btn-lg  fs-3" target="_blank">Instagram</a>
+               <a href="https://wa.me/6285795510823" class="btn btn-outline-secondary btn-lg fs-3" target="_blank">WhatsApp</a>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Akhir Home -->
+
+    <!-- Tentang Kami -->
+     <section id="tentang-kami">
+      <div class="container">
+        <div class="row text-center mb-3">
+          <div class="col mb-3 fw-bold ">
+            <h2>Tentang Kami</h2>
+          </div>
+        </div>
+        <div class="row justify-content-center fs-5 text-center ">
+          <div class="col-md-4">
+            <p>Bola Susu Lumer & Manis hadir sebagai camilan favorit dengan cita rasa lembut dan manis yang memanjakan lidah.
+                Terbuat dari bahan pilihan dan diproses secara higienis, setiap bola susu kami dibuat dengan penuh perhatian untuk 
+                menjaga kualitas dan rasa.</p>
+          </div>
+          <div class="col-md-4">
+            <p>Kami percaya bahwa camilan sederhana bisa menghadirkan kebahagiaan.
+                Karena itu, Bola Susu Lumer & Manis selalu diproduksi dalam kondisi fresh, 
+                cocok dinikmati kapan saja dan oleh siapa saja.Dengan tekstur yang lumer dan rasa yang bikin nagih,
+                 kami siap menemani momen santai, berkumpul bersama keluarga, atau sebagai teman minum susu dan teh.</p>
+          </div>
+        </div>
+      </div>
+     </section>
+     <!-- Menu -->
+      <section id="paket-harga">
+        <div class="container">
+          <div class="row text-center">
+            <div class="col">
+              <h2>Paket Bola Susu</h2>
+            </div>
+          </div>
+           <div class="row">
+      <div class="col-md-4">
+
+        <div class="card">
+          <img src="gallery/img/p.jpg" class="card-img-top" alt="menu" style="height: 300px; object-fit: cover;"
+>
+
+          <div class="card-body">
+            <p class="card-text">Isi Campur, Lumer dan Manis</p>
+            <p class="card-text fw-bold">Isi 10 Harga Rp.6.000</p>
+
+            <div class="form-floating mb-2">
+              <select class="form-select" id="rasa">
+                <option selected disabled>Pilihan Rasa</option>
+                <option value="Vanila">Vanila</option>
+                <option value="Mangga">Mangga</option>
+                <option value="Jeruk">Jeruk</option>
+                <option value="Coklat">Coklat</option>
+                <option value="Melon">Melon</option>
+                <option value="Stroberi">Stroberi</option>
+                <option value="Bluberi">Bluberi</option>
+                <option value="Anggur">Anggur</option>
+              </select>
+            </div>
+
+            <button class="btn btn-success w-100"
+              onclick="kirimWA(6285795510823)">
+              Pesan via WhatsApp
+            </button>
+
+          </div>
+        </div>
+
+      </div>
+      <div class="col-md-4">
+
+         <div class="card">
+          <img src="gallery/img/stroberi.jpg" class="card-img-top" alt="menu" style="height: 300px; object-fit: cover;"
+>
+
+          <div class="card-body">
+            <p class="card-text">Isi Campur, Lumer dan Manis</p>
+            <p class="card-text fw-bold">Isi 20 Harga Rp.12.000</p>
+
+            <div class="form-floating mb-2">
+              <select class="form-select" id="rasa">
+                <option selected disabled>Pilihan Rasa</option>
+                <option value="Vanila">Vanila</option>
+                <option value="Mangga">Mangga</option>
+                <option value="Jeruk">Jeruk</option>
+                <option value="Coklat">Coklat</option>
+                <option value="Melon">Melon</option>
+                <option value="Stroberi">Stroberi</option>
+                <option value="Bluberi">Bluberi</option>
+                <option value="Anggur">Anggur</option>
+              </select>
+            </div>
+
+            <button class="btn btn-success w-100"
+              onclick="kirimWA(6285795510823)">
+              Pesan via WhatsApp
+            </button>
+
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-md-4">
+
+         <div class="card">
+          <img src="gallery/img/coklat.jpg" class="card-img-top" alt="menu" style="height: 300px; object-fit: cover;"
+>
+
+          <div class="card-body">
+            <p class="card-text">Isi Campur, Lumer dan Manis</p>
+            <p class="card-text fw-bold">Isi 30 Harga Rp.17.000</p>
+
+            <div class="form-floating mb-2">
+              <select class="form-select" id="rasa">
+                <option selected disabled>Pilihan Rasa</option>
+                <option value="Vanila">Vanila</option>
+                <option value="Mangga">Mangga</option>
+                <option value="Jeruk">Jeruk</option>
+                <option value="Coklat">Coklat</option>
+                <option value="Melon">Melon</option>
+                <option value="Stroberi">Stroberi</option>
+                <option value="Bluberi">Bluberi</option>
+                <option value="Anggur">Anggur</option>
+              </select>
+            </div>
+
+            <button class="btn btn-success w-100"
+              onclick="kirimWA(6285795510823)">
+              Pesan via WhatsApp
+            </button>
+
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-md-4">
+
+         <div class="card">
+          <img src="gallery/img/mangga.jpg" class="card-img-top" alt="menu" style="height: 300px; object-fit: cover;"
+>
+
+          <div class="card-body">
+            <p class="card-text">Isi Campur, Lumer dan Manis</p>
+            <p class="card-text fw-bold">Isi 40 Harga Rp.22.000</p>
+
+            <div class="form-floating mb-2">
+              <select class="form-select" id="rasa">
+                <option selected disabled>Pilihan Rasa</option>
+                <option value="Vanila">Vanila</option>
+                <option value="Mangga">Mangga</option>
+                <option value="Jeruk">Jeruk</option>
+                <option value="Coklat">Coklat</option>
+                <option value="Melon">Melon</option>
+                <option value="Stroberi">Stroberi</option>
+                <option value="Bluberi">Bluberi</option>
+                <option value="Anggur">Anggur</option>
+              </select>
+            </div>
+
+            <button class="btn btn-success w-100"
+              onclick="kirimWA(6285795510823)">
+              Pesan via WhatsApp
+            </button>
+
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-md-4">
+
+         <div class="card">
+          <img src="gallery/img/jeruk.jpg" class="card-img-top" alt="menu" style="height: 300px; object-fit: cover;"
+>
+
+          <div class="card-body">
+            <p class="card-text">Isi Campur, Lumer dan Manis</p>
+            <p class="card-text fw-bold">Isi 50 Harga Rp.32.000</p>
+
+            <div class="form-floating mb-2">
+              <select class="form-select" id="rasa">
+                <option selected disabled>Pilihan Rasa</option>
+                <option value="Vanila">Vanila</option>
+                <option value="Mangga">Mangga</option>
+                <option value="Jeruk">Jeruk</option>
+                <option value="Coklat">Coklat</option>
+                <option value="Melon">Melon</option>
+                <option value="Stroberi">Stroberi</option>
+                <option value="Bluberi">Bluberi</option>
+                <option value="Anggur">Anggur</option>
+              </select>
+            </div>
+
+            <button class="btn btn-success w-100"
+              onclick="kirimWA(6285795510823)">
+              Pesan via WhatsApp
+            </button>
+
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-md-4">
+
+         <div class="card">
+          <img src="gallery/img/vanila.jpg" class="card-img-top" alt="menu" style="height: 300px; object-fit: cover;"
+>
+
+          <div class="card-body">
+            <p class="card-text">Isi Campur, Lumer dan Manis</p>
+            <p class="card-text fw-bold">Isi 100 Harga Rp. 45.000</p>
+
+            <div class="form-floating mb-2">
+              <select class="form-select" id="rasa">
+                <option selected disabled>Pilihan Rasa</option>
+                <option value="Vanila">Vanila</option>
+                <option value="Mangga">Mangga</option>
+                <option value="Jeruk">Jeruk</option>
+                <option value="Coklat">Coklat</option>
+                <option value="Melon">Melon</option>
+                <option value="Stroberi">Stroberi</option>
+                <option value="Bluberi">Bluberi</option>
+                <option value="Anggur">Anggur</option>
+              </select>
+            </div>
+
+            <button class="btn btn-success w-100"
+              onclick="kirimWA(6285795510823)">
+              Pesan via WhatsApp
+            </button>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+
+        </div>
+      </section>
+
+      
+      <!-- Akhir Menu -->
+
+      <!-- review -->
+       <section id="review">
+        <div class="container">
+          <div class="row text-center mb-3">
+            <div class="col">
+              <h2>Review</h2>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-md-4">
+              <div class="card">
+  <img src="gallery/img/pp.png" class="card-img-top" alt="review">
+</div>
+     </div>
+            <div class="col-md-4">
+              <div class="card">
+  <img src="gallery/img/r.png" class="card-img-top" alt="review">
+</div>
+     </div>
+            <div class="col-md-4">
+              <div class="card">
+  <img src="gallery/img/hhh.jpeg" class="card-img-top" alt="review">
+</div>
+     </div>
+            <div class="col-md-4 mb-3">
+              <div class="card">
+  <img src="gallery/img/vv.png" class="card-img-top" alt="review">
+</div>
+     </div>
+            <div class="col-md-4 mb-3">
+              <div class="card">
+  <img src="gallery/img/gg.png" class="card-img-top" alt="review">
+</div>
+     </div>
+            <div class="col-md-4 mb-3">
+              <div class="card">
+  <img src="gallery/img/mm.png" class="card-img-top" alt="review">
+</div>
+     </div>
+          </div>
+        </div>
+       </section>
+       <!-- Akhir review -->
+
+       <!-- contact -->
+        <section id="contact">
+          <div class="container">
+            <div class="row text-center mb-3">
+              <div class="col">
+                <h2>Contact</h2>
+              </div>
+            </div>
+            <div class="row justify-content-center">
+              <div class="col-md-6">
+                <form>
+  <div class="mb-3">
+    <label for="nama" class="form-label">Nama Lengkap</label>
+    <input type="nama" class="form-control" id="nama" aria-describedby="nama">
+  </div>
+  <div class="mb-3">
+    <label for="kontak" class="form-label">kontak</label>
+    <input type="kontak" class="form-control" id="Email" aria-describedby="kontak">
+  </div>
+  <div class="mb-3">
+  <label for="catatan" class="form-label">catatan</label>
+  <textarea class="form-control" id="catatan" rows="3"></textarea>
+  </div>
+  <button type="button" class="btn btn-success px-4" onclick="kirimWA(6285795510823)">
+  Kirim ke WhatsApp
+</button>
+
+</form>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- akhir contact -->
+
+        <!-- footer -->
+         <footer class="bg-white text-black text-center">
+          <p>created With by Love <a href="https://www.instagram.com/viaa_ftrn7">Novia Fitriani</a></p>
+         </footer>
+         <!-- Akhir footer -->
+ <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+  </body>
+</html>
